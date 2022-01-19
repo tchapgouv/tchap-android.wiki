@@ -38,7 +38,7 @@ Other documentations request to add the Charles root certificate inside the emul
 
 Manually install the certificate in the Android settings of the emulator, `Security -> Encryption & credentials -> Install a certificate -> CA certificate`, click on `Install Anyway` and select the Charles Certificate.
 
-Finally, add this code in `network-security-config.xml` file to trust the Charles certificate in your app in debug.
+Finally, add this code in `network-security-config.xml` file to trust the Charles certificate while debugging your app.
 
 ```
     <debug-overrides>
@@ -55,7 +55,7 @@ First, deactivate the macOS traffic (if it is activated) which is not necessary 
 
 You should not view all the internet traffic coming from your emulator left panel of Charles. Click on a request to see more details.
 
-# Some useful documentations
+# Some useful documentation
 
 https://www.charlesproxy.com/documentation/configuration/browser-and-system-configuration/
 https://www.charlesproxy.com/documentation/using-charles/ssl-certificates/
