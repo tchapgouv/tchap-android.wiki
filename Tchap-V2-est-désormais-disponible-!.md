@@ -25,7 +25,9 @@ Tchap Android V2 instaure un nouveau socle qui permettra d'introduire des nouvea
 
 **Pour les détenteurs d'appareils sécurisés ne pouvant accéder au Play Store,** l'application peut être téléchargée via la plateforme dédiée mise à disposition par votre administration. 
 
-Il est également possible de l'installer manuellement via [ce répertoire](https://github.com/tchapgouv/tchap-android-v2/releases/latest),  en téléchargeant le fichier .apk correspondant a l'architecture de votre appareil. Considérez premièrement les fichiers .apk dont le l'intitulé contient "arm64-v8a", et reportez-vous sur les intitulés "armeabi-v7a" en cas d'échec d'installation.
+Il est également possible de l'installer manuellement via [ce répertoire](https://github.com/tchapgouv/tchap-android-v2/releases/latest),  en téléchargeant le fichier .apk correspondant à l'architecture de votre appareil. 
+
+Considérez premièrement les fichiers .apk dont le l'intitulé contient "arm64-v8a", et reportez-vous sur les intitulés "armeabi-v7a" en cas d'échec d'installation.
 
 ✉️  **Pour toute question, contactez l'équipe à l'adresse support@tchap.beta.gouv.fr**
 
