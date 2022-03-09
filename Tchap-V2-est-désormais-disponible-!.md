@@ -1,5 +1,3 @@
-# L'application Tchap Android V2 est disponible depuis ce mercredi 9 mars 2022 !
-
 ## Au programme 
 
 Tchap Android V2 instaure un nouveau socle qui permettra d'introduire des nouveautés plus simplement dans votre application, et de la maintenir aux meilleurs standards fonctionnels et de sécurité. 
