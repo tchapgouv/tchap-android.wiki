@@ -37,17 +37,23 @@ We will merge all the rebases in this branch and after the branch will be merged
 
 ### Restart your merge and commit without doing any changes and with the template message "Merge vector-im/element-android vX.X.X into element-rebase"
 `git merge --abort`
+
 `git merge vX.X.X -m "Merge vector-im/element-android vX.X.X into element-rebase"`
+
 `git add .`
+
 `git merge --continue`
 
 ### Apply your changes and add them
 `git stash apply`
+
 `git add <path_to_sourcefile-1> <path_to_sourcefile-2>`
+
 `git commit -m 'explain your changes here'`
 
 ### Remove tags coming from element
 `git tag --merged upstream/main | xargs git tag -d `
+
 `git tag --no-merged develop | xargs git tag -d`
 
 ### Push your branch on the repository
@@ -57,10 +63,12 @@ We will merge all the rebases in this branch and after the branch will be merged
 
 ### Squash the last 2 commits or more when the PR is approved. DO NOT SQUASH ELEMENT COMMITS TO PRESERVE THE HISTORY !
 `git rebase -i HEAD~2`
+
 `git push origin rebase/element-android-X.X.X --force-with-lease`
 
 ### When PR was merged you should add a tag on the commit to checkout easily this merge in the future if necessary.
 `git checkout develop git tag element\_vX.X.X`
+
 `git push origin refs/tags/element\_vX.X.X`
 
 ### Well done ! You have successfully merged element-android in Tchap-android.
