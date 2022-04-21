@@ -59,9 +59,9 @@ We will merge all the rebases in this branch and after the branch will be merged
 ### Push your branch on the repository
 `git push origin rebase/element-android-X.X.X`
 
-### Create a pull request to merge your commit into element-rebase. DO NOT SQUASH ELEMENT COMMITS TO PRESERVE THE HISTORY !
+### Create a pull request to merge your branch into element-rebase. (Dont squash element commits: we want to preserve the git history)
 
-### Squash the last 2 commits or more when the PR is approved. DO NOT SQUASH ELEMENT COMMITS TO PRESERVE THE HISTORY !
+## When you PR is approved, you can squash your commits; only your merged commits not the element commits.
 `git rebase -i HEAD~2`
 
 `git push origin rebase/element-android-X.X.X --force-with-lease`
