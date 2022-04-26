@@ -45,9 +45,9 @@ We will merge all the rebases in this branch and after the branch will be merged
 `git merge --continue`
 
 ### Apply your changes and add them
-`git stash apply`
+`git checkout -- stash .`
 
-`git add <path_to_sourcefile-1> <path_to_sourcefile-2>`
+`git add .`
 
 `git commit -m 'explain your changes here'`
 
