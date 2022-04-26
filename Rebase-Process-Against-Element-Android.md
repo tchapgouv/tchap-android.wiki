@@ -67,9 +67,9 @@ We will merge all the rebases in this branch and after the branch will be merged
 `git push origin rebase/element-android-X.X.X --force-with-lease`
 
 ### When PR was merged you should add a tag on the commit to checkout easily this merge in the future if necessary.
-`git checkout develop git tag element\_vX.X.X`
+`git checkout develop git tag element_vX.X.X`
 
-`git push origin refs/tags/element\_vX.X.X`
+`git push origin refs/tags/element_vX.X.X`
 
 ### Well done ! You have successfully merged element-android in Tchap-android.
 
