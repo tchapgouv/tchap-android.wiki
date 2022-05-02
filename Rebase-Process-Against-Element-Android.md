@@ -36,25 +36,19 @@ We will merge all the rebases in this branch and after the branch will be merged
 `git stash -u`
 
 ### Restart your merge and commit without doing any changes and with the template message "Merge vector-im/element-android vX.X.X into element-rebase"
-`git merge --abort`
-
-`git merge vX.X.X -m "Merge vector-im/element-android vX.X.X into element-rebase"`
-
-`git add .`
-
-`git merge --continue`
+```git merge --abort
+git merge vX.X.X -m "Merge vector-im/element-android vX.X.X into element-rebase"
+git add .
+git merge --continue```
 
 ### Apply your changes and add them
-`git checkout -- stash .`
-
-`git add .`
-
-`git commit -m 'explain your changes here'`
+```git checkout -- stash .
+git add .
+git commit -m 'explain your changes here'```
 
 ### Remove tags coming from element
-`git tag --merged upstream/main | xargs git tag -d `
-
-`git tag --no-merged develop | xargs git tag -d`
+```git tag --merged upstream/main | xargs git tag -d
+git tag --no-merged develop | xargs git tag -d```
 
 ### Push your branch on the repository
 `git push origin rebase/element-android-X.X.X`
@@ -62,11 +56,9 @@ We will merge all the rebases in this branch and after the branch will be merged
 ### Create a pull request to merge your branch into element-rebase. (Dont squash element commits: we want to preserve the git history)
 
 ### When you PR is approved, you can squash your commits; only your merged commits not the element commits.
-`git log --pretty=format:"%H" --merges -n 1 | xargs git reset --soft`
-
-`git commit --amend`
-
-`git push origin rebase/element-android-X.X.X --force-with-lease`
+```git log --pretty=format:"%H" --merges -n 1 | xargs git reset --soft
+git commit --amend
+git push origin rebase/element-android-X.X.X --force-with-lease```
 
 ### When PR was merged you should add a tag on the commit to checkout easily this merge in the future if necessary.
 ```git checkout develop`
