@@ -25,13 +25,10 @@ Tchap Android V2 instaure un nouveau socle qui permettra d'introduire des nouvea
 
 **Pour les détenteurs d'appareils sécurisés ne pouvant accéder au Play Store,** l'application peut être téléchargée via la plateforme dédiée mise à disposition par votre administration. 
 
-Il est également possible de l'installer manuellement en suivant les étapes : 
+Il est également possible de l'installer manuellement en suivant les étapes suivantes :
 
-✉️  **Pour toute question, contactez l'équipe à l'adresse support@tchap.beta.gouv.fr**
 
-**Vos retours d'expérience sont également les bienvenus sur le forum [Tchap Retex](https://tchap.gouv.fr/#/room/#TchapretexQAD0C1J:agent.dinum.tchap.gouv.fr) !**
-
-## Quelles versions d'APKs pour le store privé de mes appareils ?
+## Quelles versions d'APKs choisir pour le store privé de mes appareils ?
 
 Les APKs sont disponible [en cliquant ici](https://github.com/tchapgouv/tchap-android-v2/releases/latest).
 
@@ -59,3 +56,7 @@ Ces APKs consomment plus de batterie car l'application doit rester connecter au 
 
 > Si vous ne connaissez pas l'architecture de vos appareils et que vous ne pouvez pas mettre plusieurs APKs dans votre store, choissisez arm64-v8a si vous avez des appareils récents (après 2017) sinon armeabi-v7a.
 
+## Des questions ?
+✉️  **Pour toute question, contactez l'équipe à l'adresse support@tchap.beta.gouv.fr**
+
+**Vos retours d'expérience sont également les bienvenus sur le forum [Tchap Retex](https://tchap.gouv.fr/#/room/#TchapretexQAD0C1J:agent.dinum.tchap.gouv.fr) !**
