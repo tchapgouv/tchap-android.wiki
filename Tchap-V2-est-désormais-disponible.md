@@ -32,3 +32,27 @@ Considérez premièrement les fichiers .apk dont le l'intitulé contient "arm64-
 ✉️  **Pour toute question, contactez l'équipe à l'adresse support@tchap.beta.gouv.fr**
 
 **Vos retours d'expérience sont également les bienvenus sur le forum [Tchap Retex](https://tchap.gouv.fr/#/room/#TchapretexQAD0C1J:agent.dinum.tchap.gouv.fr) !**
+
+## Quels versions d'APKs pour le store privé de mes appareils ?
+
+
+### Les google services sont installés sur le téléphone pour la gestion des notifications et vous ne faites pas d'interception de traffic HTTPS ?
+Voici les APKs à installer :
+gplay-tchap-withoutvoip-withpinning-arm64-v8a-v_.apk (Tous les derniers téléphone)
+gplay-tchap-withoutvoip-withpinning-armeabi-v7a-v_.apk
+gplay-tchap-withoutvoip-withpinning-x86-v_.apk
+gplay-tchap-withoutvoip-withpinning-x86_64-v_.apk
+
+> Si vous ne connaissez pas l'architecture de vos appareils et que vous ne pouvez pas mettre plusieurs APKs dans votre store, choissisez arm64-v8a si vous avez des appareils récents (après 2017) sinon armeabi-v7a.
+
+### Vous n'avez pas les google services sur les téléphones et vous faites de l'interception de traffic HTTPS avec un certificat embarqué sur les téléphones ?
+Voici les APKs à installer : 
+fdroid-tchap-withoutvoip-withoutpinning-arm64-v8a-v_.apk
+fdroid-tchap-withoutvoip-withoutpinning-armeabi-v7a-v_.apk
+fdroid-tchap-withoutvoip-withoutpinning-x86-v_.apk
+fdroid-tchap-withoutvoip-withoutpinning-x86_64-v_.apk
+
+Ces APKs consomment plus de batterie car l'application doit rester connecter au serveur Tchap en continue.
+
+> Si vous ne connaissez pas l'architecture de vos appareils et que vous ne pouvez pas mettre plusieurs APKs dans votre store, choissisez arm64-v8a si vous avez des appareils récents (après 2017) sinon armeabi-v7a.
+
