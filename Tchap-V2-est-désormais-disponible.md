@@ -41,8 +41,6 @@ gplay-tchap-withoutvoip-withpinning-x86-v_.apk
 gplay-tchap-withoutvoip-withpinning-x86_64-v_.apk
 ```
 
-> Si vous ne connaissez pas l'architecture de vos appareils et que vous ne pouvez pas mettre plusieurs APKs dans votre store, choisissez arm64-v8a si vous avez des appareils récents (après 2017), sinon armeabi-v7a.
-
 **Vous n'avez pas les google services sur les téléphones et vous faites de l'interception de traffic HTTPS avec un certificat embarqué sur les téléphones ?**
 Voici les APKs à installer : 
 ```
@@ -54,7 +52,7 @@ fdroid-tchap-withoutvoip-withoutpinning-x86_64-v_.apk
 
 Ces APKs consomment plus de batterie car l'application doit rester connectée au serveur Tchap en continu.
 
-> Si vous ne connaissez pas l'architecture de vos appareils et que vous ne pouvez pas mettre plusieurs APKs dans votre store, choisissez arm64-v8a si vous avez des appareils récents (après 2017), sinon armeabi-v7a.
+> Si vous ne connaissez pas l'architecture de vos appareils et que vous ne pouvez pas mettre plusieurs APKs dans votre store, arm64-v8a est le plus probable si vous avez des appareils récents, sinon armeabi-v7a est compatible avec tous mais il est moins optimisé.
 
 ## Des questions ?
 ✉️  **Pour toute question, contactez l'équipe à l'adresse support@tchap.beta.gouv.fr**
