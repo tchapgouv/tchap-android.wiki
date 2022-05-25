@@ -35,9 +35,6 @@ We will merge all the rebases in this branch and after the branch will be merged
 ### Please RESOLVE conflicts or/and FIX build issue then stash to apply them later.
 `git stash -u`
 
-### Restart your merge and commit without doing any changes and with the template message "Merge vector-im/element-android vX.X.X into element-rebase"
-`git merge --abort`
-
 `git merge vX.X.X -m "Merge vector-im/element-android vX.X.X into element-rebase"`
 
 `git add .`
