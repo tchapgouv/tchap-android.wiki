@@ -1,1 +1,1 @@
-Welcome to the tchap-android-v2 wiki!
+Welcome to the tchap-android wiki!
