@@ -1,3 +1,5 @@
+# Bienvenue dans la nouvelle version de Tchap-Android ! 
+
 ## Au programme 
 
 Tchap Android V2 instaure un nouveau socle qui permettra d'introduire des nouveautés plus simplement dans votre application, et de la maintenir aux meilleurs standards fonctionnels et de sécurité. 
