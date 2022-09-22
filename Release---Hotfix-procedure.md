@@ -3,6 +3,7 @@ For the release versions of Tchap-Android, we use [git-flow](https://danielkumme
 # Hotfix
 
 /!\ Be sure to always be up to date in your local git repository with develop and main branches.
+You must have the right to push on develop and main to finish the git-flow process.
 
 1. Create and push to origin a hotfix branch `hotfix/tchap_vX.Y.Z` using git-flow.
 2. Add a commit to increment the minor version number (`Z`) of Tchap-Android in `build.gradle` and `towncrier.toml`.
