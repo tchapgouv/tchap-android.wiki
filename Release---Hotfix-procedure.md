@@ -19,6 +19,6 @@ TODO
 
 ### /!\ To continue, you must have the right to push on develop and main to finish the git-flow process.
 
-9. If there is no error, add a tag tchap_vX.Y.Z on the merge commit to main, push the tag, the main branch and develop to origin.
+9. If there is no error, add a tag `tchap_vX.Y.Z` on the merge commit against main, push the tag, the main branch and develop to origin.
 10. The hotfix PR on Github should be automatically merged and the hotfix branch deleted.
 11. You can now create the version on GitHub and copy past the changelog.
