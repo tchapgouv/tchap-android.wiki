@@ -13,4 +13,5 @@ For the release versions of Tchap-Android, we use [git-flow](https://danielkumme
 7. Once approved, **DO NOT MERGE THE PR**.
 8. Finish the git-flow LOCALLY and DO NOT REMOVE the hotfix branch, do not push anything to origin for the moment.
 9. If there is no error, add a tag tchap_vX.Y.Z on the merge commit to main, push the tag, the main branch and develop to origin.
-10. You can now create the version on GitHub and copy past the changelog
+10. The hotfix PR on Github should be automatically merged and the hotfix branch deleted.
+11. You can now create the version on GitHub and copy past the changelog
