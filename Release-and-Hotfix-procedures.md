@@ -1,6 +1,6 @@
 For the release versions of Tchap-Android, we use [git-flow](https://danielkummer.github.io/git-flow-cheatsheet/index.fr_FR.html).
 
-### /!\ Be sure to always be up to date in your local git repository with develop and main branches.
+### /!\ Before starting any procedure, be sure to always be up to date in your local git repository with develop and main branches.
 
 # Release
 
