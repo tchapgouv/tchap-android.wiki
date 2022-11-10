@@ -16,7 +16,7 @@ For the release versions of Tchap-Android, we use [git-flow](https://danielkumme
 
 8. If there is no error, add a tag `tchap_vX.Y.Z` on the merge commit against main, push the `tag`, `main` and `develop` branches to origin.
 9. The release PR on Github should have been automatically merged and the release branch deleted (no action needed from your side).
-10. You can now create the version on GitHub and copy past the changelog.
+10. You can now create the release or pre-release on GitHub and copy past the changelog.
 
 
 # Hotfix
