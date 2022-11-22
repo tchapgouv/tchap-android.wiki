@@ -20,7 +20,7 @@ We will merge all the rebases in this branch and after the branch will be merged
 ## TODO for each rebase
 
 
-### Add upstream (element-android) remote repository) if you don’t have it
+### Add upstream (element-android) remote repository if you don’t have it
 `git remote add upstream git@github.com:vector-im/element-android.git --no-tags`
 
 ### Download Git LFS files from upstream
