@@ -23,6 +23,9 @@ We will merge all the rebases in this branch and after the branch will be merged
 ### Add upstream (element-android) remote repository) if you don’t have it
 `git remote add upstream git@github.com:vector-im/element-android.git --no-tags`
 
+### Download Git LFS files from upstream
+`git lfs fetch upstream --all`
+
 ### Fetch specific tag from upstream repository
 `git fetch upstream tag vX.X.X`
 
@@ -55,6 +58,9 @@ We will merge all the rebases in this branch and after the branch will be merged
 
 ### Push your branch on the repository
 `git push origin rebase/element-android-X.X.X`
+
+### Push queued large files to the Git LFS endpoint
+`git lfs push origin --all`
 
 ### Create a pull request to merge your branch into element-rebase. (Dont squash element commits: we want to preserve the git history)
 
