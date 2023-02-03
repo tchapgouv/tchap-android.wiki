@@ -52,6 +52,8 @@ fdroid-tchap-withoutvoip-withoutpinning-x86-v_.apk
 fdroid-tchap-withoutvoip-withoutpinning-x86_64-v_.apk
 ```
 
+Pour rester informer et obtenir les hashs de contrôle, un salon Tchap est disponible à l'adresse suivante https://tchap.gouv.fr/#/room/#TchapAppareilsscuriss1RxZRqODmjC:agent.dinum.tchap.gouv.fr ou en recherchant "Tchap - Appareils sécurisés" dans l'annuaire (Vous devez avoir un compte Tchap pour accèder au salon). 
+
 Ces APKs consomment plus de batterie car l'application doit rester connectée au serveur Tchap en continu.
 
 > Si vous ne connaissez pas l'architecture de vos appareils et que vous ne pouvez pas mettre plusieurs APKs dans votre store, arm64-v8a est le plus probable si vous avez des appareils récents, sinon armeabi-v7a est compatible avec tous mais il est moins optimisé.
