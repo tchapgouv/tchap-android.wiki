@@ -10,6 +10,8 @@ ext.versionMinor = 8
 ext.versionPatch = 3
 ```
 
+Il faut aussi mettre au même niveau le numéro de version dans le fichier `towncrier.toml`.
+
 Une fois ces modifications mergées sur laq branche `main` et le tag ajouté, la CI GitHub va produire les APK Tchap Android non signés (ceux-ci sont trouvables dans les 'actions').
 
 Ces APK doivent ensuite être signés. Ils pourront ensuite être uploadés à la main sur la console développeur du Google Play Store.
