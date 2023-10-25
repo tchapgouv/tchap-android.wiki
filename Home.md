@@ -37,19 +37,19 @@ Les APKs sont disponibles [en cliquant ici](https://github.com/tchapgouv/tchap-a
 **Les google services sont installés sur le téléphone pour la gestion des notifications et vous ne faites pas d'interception de traffic HTTPS ?**
 Voici les APKs à installer :
 ```
-gplay-tchap-withoutvoip-withpinning-arm64-v8a-v_.apk (Tous les derniers téléphone)
-gplay-tchap-withoutvoip-withpinning-armeabi-v7a-v_.apk
-gplay-tchap-withoutvoip-withpinning-x86-v_.apk
-gplay-tchap-withoutvoip-withpinning-x86_64-v_.apk
+gplay-tchap-rustCrypto-withoutvoip-withpinning-arm64-v8a-v_.apk (Tous les derniers téléphone)
+gplay-tchap-rustCrypto-withoutvoip-withpinning-armeabi-v7a-v_.apk
+gplay-tchap-rustCrypto-withoutvoip-withpinning-x86-v_.apk
+gplay-tchap-rustCrypto-withoutvoip-withpinning-x86_64-v_.apk
 ```
 
 **Vous n'avez pas les google services sur les téléphones et vous faites de l'interception de traffic HTTPS avec un certificat embarqué sur les téléphones ?**
 Voici les APKs à installer : 
 ```
-fdroid-tchap-withoutvoip-withoutpinning-arm64-v8a-v_.apk
-fdroid-tchap-withoutvoip-withoutpinning-armeabi-v7a-v_.apk
-fdroid-tchap-withoutvoip-withoutpinning-x86-v_.apk
-fdroid-tchap-withoutvoip-withoutpinning-x86_64-v_.apk
+fdroid-tchap-rustCrypto-withoutvoip-withoutpinning-arm64-v8a-v_.apk
+fdroid-tchap-rustCrypto-withoutvoip-withoutpinning-armeabi-v7a-v_.apk
+fdroid-tchap-rustCrypto-withoutvoip-withoutpinning-x86-v_.apk
+fdroid-tchap-rustCrypto-withoutvoip-withoutpinning-x86_64-v_.apk
 ```
 
 Pour rester informer et obtenir les hashs de contrôle, un salon Tchap est disponible à l'adresse suivante https://tchap.gouv.fr/#/room/#TchapAppareilsscuriss1RxZRqODmjC:agent.dinum.tchap.gouv.fr ou en recherchant "Tchap - Appareils sécurisés" dans l'annuaire (Vous devez avoir un compte Tchap pour accèder au salon). 
