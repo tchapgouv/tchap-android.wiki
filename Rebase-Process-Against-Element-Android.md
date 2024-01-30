@@ -21,7 +21,7 @@ We will merge all the rebases in this branch and after the branch will be merged
 
 
 ### Add upstream (element-android) remote repository if you don’t have it
-`git remote add upstream git@github.com:vector-im/element-android.git --no-tags`
+`git remote add upstream git@github.com:element-hq/element-android.git --no-tags`
 
 ### Download Git LFS files from upstream
 `git lfs fetch upstream --all`
@@ -38,7 +38,7 @@ We will merge all the rebases in this branch and after the branch will be merged
 ### Please RESOLVE conflicts or/and FIX build issue then stash to apply them later.
 `git stash -u`
 
-`git merge vX.X.X -m "Merge vector-im/element-android vX.X.X into element-rebase"`
+`git merge vX.X.X -m "Merge element-hq/element-android vX.X.X into element-rebase"`
 
 `git add .`
 
